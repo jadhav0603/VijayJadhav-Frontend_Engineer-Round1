@@ -1,24 +1,42 @@
 import React, { useContext } from "react";
 import Navbar from "../Components/Navbar";
 import { CityContextAPI } from "../ContextAPI/CityContexAPI";
+import HomeContend from "../Components/HomeContent";
+import Gallary from "../Components/Gallary";
+import PostBtn from "../Components/PostBtn";
+import ProjectDetails from "../Components/ProjectDetails";
+import About from "../Components/About";
+import Form from "../Components/Form";
 
 const Home = () => {
   const { city } = useContext(CityContextAPI);
   return (
-    <div className="bg-[#f8f9fa]">
-      
+    <div className="bg-[#f8f9fa] overflow-hidden">
       <Navbar />
 
+      <div className="md:px-12 px-8 py-5">
+        <PostBtn className="block md:hidden bg-gray-300 mb-2 w-fit" />
 
-      <div className="flex justify-between px-12 py-5">
-        <div>
-          Home / Projects in {city} / Sector 57/ <span>Godrej Nature Plus</span>
+        <div className="flex flex-wrap justify-between md:text-2xl">
+          <div>
+            Home / Projects in {city} / Sector 57/{" "}
+            <span>Godrej Nature Plus</span>
+          </div>
+          <div>Last Updated On : {new Date().toLocaleDateString()}</div>
         </div>
-        <div>Last Updated On : {new Date().toLocaleDateString()}</div>
+
+        <HomeContend />
+
+        <Gallary />
+
+        <ProjectDetails />
+        <div className="md:flex gap-4">
+          <div className="md:w-[90vw]">
+            <About />
+          </div>
+          <div><Form /></div>
+        </div>
       </div>
-
-      
-
     </div>
   );
 };
