@@ -9,8 +9,8 @@ import {
 
 const Footer = () => {
   return (
-    <div className="bg-[#002B5C] text-[#ffffff] flex justify-around px-[4vw] py-[6vw]">
-      <div>
+    <div className="bg-[#002B5C] text-[#ffffff] flex flex-col md:flex-row gap-5 w-full m-auto  justify-around px-[4vw] py-[6vw]">
+      <div className="w-fit flex flex-col m-auto">
         <img className="w-[20vw]" src={logo} alt="logo" />
         <p className="flex flex-wrap">
           Transforming real eastate experiences with innovative solution and <br></br>
@@ -23,10 +23,10 @@ const Footer = () => {
         </div>
       </div>
 
-      <div >
+      <div className="w-fit flex m-auto">
        <table className="">
          <tr className="flex">
-          <th className="w-[15vw] flex justify-start">Quick Link</th>
+          <th className="w-[15vw] flex justify-start py-2">Quick Link</th>
           <th className="w-[15vw] flex justify-start">Explore By Locality</th>
           <th className="w-[15vw] flex justify-start">Get in Touch</th>
         </tr>
