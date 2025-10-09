@@ -11,7 +11,7 @@ const Navbar = () => {
   const {setCity} = useContext(CityContextAPI)
 
   return (
-    <div className="justify-center bg-[#002b5c] w-[100vw] m-0 px-[10px] text-white flex items-center text-sm md:text-lg lg:text-xl text-center ">
+    <div className="justify-center bg-[#002B5C] w-[100vw] m-0 px-[10px] text-white flex items-center text-sm md:text-lg lg:text-xl text-center ">
       <div className="flex items-center justify-between" >
       <img className="px-[2vw] py-2 w-[20vw]" src={logo} alt="logo" />
 

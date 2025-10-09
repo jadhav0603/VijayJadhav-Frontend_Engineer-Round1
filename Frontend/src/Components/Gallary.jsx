@@ -6,7 +6,7 @@ import gallary3 from "../assets/gallary3.png";
 const Gallary = () => {
   return (
     <div className="">
-      <div className="grid grid-cols-2 md:grid-cols-[60vw_34vw] gap-2">
+      <div className="grid grid-cols-2 md:grid-cols-[58.3vw_34vw] gap-2">
         <img className="col-span-2 md:col-span-1 md:row-span-2 md:w-[100%] md:h-[100%] rounded-lg" src={gallary1} alt="image1" />
         <video
           src={video}
