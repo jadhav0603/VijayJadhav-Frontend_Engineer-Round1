@@ -24,42 +24,43 @@ const Footer = () => {
       </div>
 
       <div className="w-fit flex m-auto">
-       <table className="">
-         <tr className="flex">
-          <th className="w-[15vw] flex justify-start py-2">Quick Link</th>
-          <th className="w-[15vw] flex justify-start">Explore By Locality</th>
-          <th className="w-[15vw] flex justify-start">Get in Touch</th>
+       <table className="w-[90vw] md:w-fit flex flex-col justify-around">
+        
+        <tr className="flex justify-around">
+          <th className="md:w-[15vw] flex justify-start py-2">Quick Link</th>
+          <th className="md:w-[15vw] flex justify-start">Explore By Locality</th>
+          <th className="md:w-[15vw] flex justify-start">Get in Touch</th>
         </tr>
 
-        <tr className="flex">
-          <td className="w-[15vw] flex justify-start">Home</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">Golf Course</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">connect@acredge.in</td>
+        <tr className="flex justify-around">
+          <td className="w-[15vw] flex justify-star">Home</td>
+          <td className="w-[15vw] flex justify-star">Golf Course</td>
+          <td className="w-[15vw] flex justify-star">connect@acredge.in</td>
         </tr>
 
-        <tr className="flex">
-          <td className="w-[15vw] w-[15vw] flex justify-star">About us</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">Extension Road</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">+91 124 626 7865</td>
+        <tr className="flex justify-around">
+          <td className="w-[15vw]  flex justify-star">About us</td>
+          <td className="w-[15vw]  flex justify-star">Extension Road</td>
+          <td className="w-[15vw] flex justify-star">+91 124 626 7865</td>
         </tr>
 
-        <tr className="flex">
-          <td className="w-[15vw] w-[15vw] flex justify-star">Properties</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">Drarka ExpressWay</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">Corporate Office:Two Horizon Center, DLF Phase 5</td>
+        <tr className="flex justify-around">
+          <td className="w-[15vw] flex justify-star">Properties</td>
+          <td className="w-[15vw]  flex justify-star">Drarka ExpressWay</td>
+          <td className="w-[15vw]  flex justify-star">Corporate Office:Two Horizon Center, DLF Phase 5</td>
         </tr>
 
-        <tr className="flex">
-          <td className="w-[15vw] w-[15vw] flex justify-star">Services</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">South Gurgaon</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">Golf Course Road</td>
+        <tr className="flex justify-around">
+          <td className="w-[15vw]  flex justify-star">Services</td>
+          <td className="w-[15vw]  flex justify-star">South Gurgaon</td>
+          <td className="w-[15vw]  flex justify-star">Golf Course Road</td>
         </tr>
 
-        <tr className="flex">
-          <td className="w-[15vw] w-[15vw] flex justify-star">contact US</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">MG Road</td>
-          <td className="w-[15vw] w-[15vw] flex justify-star">Gurugram, Haryana 122002, IN</td>
-        </tr>
+        <tr className="flex justify-around">
+          <td className="w-[15vw]  flex justify-star">contact US</td>
+          <td className="w-[15vw]  flex justify-star">MG Road</td>
+          <td className="w-[15vw]  flex justify-star">Gurugram, Haryana 122002, IN</td>
+        </tr> 
        </table>
 
       </div>
