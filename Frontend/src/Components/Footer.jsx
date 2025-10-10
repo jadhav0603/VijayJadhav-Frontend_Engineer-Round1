@@ -25,17 +25,19 @@ const Footer = () => {
 
       <div className="w-fit flex m-auto">
        <table className="w-[90vw] md:w-fit flex flex-col justify-around">
-        
-        <tr className="flex justify-around">
-          <th className="md:w-[15vw] flex justify-start py-2">Quick Link</th>
+        <thead>
+          <tr className="flex justify-around py-4">
+          <th className="md:w-[15vw] flex justify-start">Quick Link</th>
           <th className="md:w-[15vw] flex justify-start">Explore By Locality</th>
           <th className="md:w-[15vw] flex justify-start">Get in Touch</th>
         </tr>
-
+        </thead>
+        
+        <tbody>
         <tr className="flex justify-around">
           <td className="w-[15vw] flex justify-star">Home</td>
           <td className="w-[15vw] flex justify-star">Golf Course</td>
-          <td className="w-[15vw] flex justify-star">connect@acredge.in</td>
+          <td className="w-[15vw] flex flex-wrap justify-star">connect@acredge.in</td>
         </tr>
 
         <tr className="flex justify-around">
@@ -61,6 +63,7 @@ const Footer = () => {
           <td className="w-[15vw]  flex justify-star">MG Road</td>
           <td className="w-[15vw]  flex justify-star">Gurugram, Haryana 122002, IN</td>
         </tr> 
+        </tbody>
        </table>
 
       </div>
